@@ -401,7 +401,7 @@ const projects = {
       description: "Otiumly est un projet de solution digitale pour les organisateurs de retraites, de stages sportifs et de séjours bien-être.",
       opportunity: "Les organisateurs de ces séjours pilotent toute l’intendance dans des tableurs et des virements dispersés : échéanciers de paiement, relances, régimes et allergies, attribution des chambres, communication avant le séjour. Le segment, fait surtout d’indépendants et de petites structures, s’organise encore largement avec des outils généralistes, ce qui en fait un terrain de digitalisation du tourisme.",
       offer: "Réunir cette intendance dans un seul back-office : paiements et relances, régimes, chambres et préparation du séjour, dans le respect du cadre français.",
-      link: "https://otiumly.com"
+      link: "#"
     },
     lifeclub: {
       title: "Life Club",
@@ -555,7 +555,7 @@ const projects = {
       description: "Otiumly is a digital solution project for organisers of retreats, sports camps and wellness stays.",
       opportunity: "Organisers of these stays run all the logistics across spreadsheets and scattered bank transfers: payment schedules, reminders, diets and allergies, room allocation, pre-stay communication. The segment is made up mostly of independents and small operators, and still relies largely on general-purpose tools, which makes it a clear case for digitising part of the tourism sector.",
       offer: "Bringing all of this into a single back office: payments and reminders, diets, rooms and stay preparation, in line with French regulations.",
-      link: "https://otiumly.com"
+      link: "#"
     },
     lifeclub: {
       title: "Life Club",
