@@ -121,3 +121,15 @@ Domiciliation address completed: 17 rue Gioffredo, 06000 Nice, France.
 - Desktop keeps logo + VENTURE & GROWTH STUDIO + À propos / Participations / Contact + FR/EN.
 - Mobile keeps the fixed black bar with logo + VENTURE & GROWTH STUDIO + FR/EN only.
 - Mobile top hero duplicate logo is hidden because the fixed black bar now carries the brand.
+
+## V17 changes (2026-12-24, branche `refonte-positionnement-2026-12`)
+
+- Repositionnement : venture & growth studio basé à Nice, voyage, sport, bien-être et développement international.
+- Nouveau hero, deux CTA, localisation Nice · French Riviera · France.
+- Activités Ventures & Growth réécrites, encadré « Se développer en France », six secteurs.
+- Nouvelle section Travel & Destination Management (projet de DMC à l'étude, avertissement réglementaire Atout France).
+- « Nos participations » devient « Nos projets » / « Our ventures » : onze projets, filtres, fiches détaillées (description, opportunité, offre, travaux, prochaines étapes).
+- Sections Fondateur et Expertise (six domaines, origine de chaque compétence indiquée).
+- SEO : title, description, Open Graph, JSON-LD (Organization, Person, WebSite), hreflang, `?lang=en`, `sitemap.xml`, `robots.txt`.
+- Langue : `?lang=en` force l'anglais ; le bouton FR/EN met l'URL à jour.
+- Fiches projets : modifier `projects.fr` et `projects.en` dans `app.js`.

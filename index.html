@@ -3,15 +3,23 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>887 Studio — Ventures & Growth</title>
-  <meta name="description" content="887 Studio — Ventures & Growth. Créer le mouvement et porter le changement." />
-  <meta property="og:title" content="887 Studio — Ventures & Growth" />
-  <meta property="og:description" content="Créer le mouvement et porter le changement." />
+  <title>887 Studio · Venture &amp; Growth Studio à Nice, Côte d’Azur</title>
+  <meta name="description" content="Venture studio indépendant à Nice : nouvelles activités dans le voyage, le sport et le bien-être sur la Côte d’Azur, et développement des entreprises internationales en France." />
+  <link rel="canonical" href="https://www.887studio.fr/" />
+  <link rel="alternate" hreflang="fr" href="https://www.887studio.fr/" />
+  <link rel="alternate" hreflang="en" href="https://www.887studio.fr/?lang=en" />
+  <link rel="alternate" hreflang="x-default" href="https://www.887studio.fr/" />
+  <meta property="og:site_name" content="887 Studio" />
+  <meta property="og:title" content="887 Studio · Venture &amp; Growth Studio à Nice, Côte d’Azur" />
+  <meta property="og:description" content="Nouvelles activités dans le voyage, le sport et le bien-être sur la Côte d’Azur, et développement des entreprises internationales en France." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.887studio.fr/" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:locale:alternate" content="en_GB" />
   <meta property="og:image" content="https://www.887studio.fr/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="887 Studio, Venture &amp; Growth Studio" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" href="assets/887-favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,6 +27,68 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=KoHo:wght@300;400;500;600;700&display=swap" />
   <link rel="stylesheet" href="styles.css" />
   <script defer src="/_vercel/insights/script.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.887studio.fr/#org",
+        "name": "887 Studio",
+        "alternateName": "887 Studio, Venture & Growth Studio",
+        "url": "https://www.887studio.fr/",
+        "logo": "https://www.887studio.fr/assets/887-favicon.png",
+        "description": "Independent venture and growth studio based in Nice, France. It develops new ventures in experiential travel, outdoor sports, wellness and digital products on the French Riviera, and supports international companies with market entry and business development in France.",
+        "foundingDate": "2026",
+        "founder": { "@id": "https://www.887studio.fr/#founder" },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Nice",
+          "postalCode": "06000",
+          "addressRegion": "Provence-Alpes-Côte d’Azur",
+          "addressCountry": "FR"
+        },
+        "areaServed": ["France", "French Riviera"],
+        "knowsLanguage": ["fr", "en"],
+        "knowsAbout": [
+          "Venture building",
+          "International business development",
+          "Market entry France",
+          "Destination management",
+          "Inbound tourism",
+          "Experiential travel",
+          "Sports tourism",
+          "Outdoor experiences",
+          "Wellness travel",
+          "Tourism business development",
+          "Health, fitness and wellness",
+          "Digital products"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.887studio.fr/#founder",
+        "name": "Vincent Benoist",
+        "jobTitle": "Founder",
+        "worksFor": { "@id": "https://www.887studio.fr/#org" },
+        "homeLocation": { "@type": "Place", "name": "Nice, France" },
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "ESCP Business School" },
+          { "@type": "CollegeOrUniversity", "name": "Université Paris-Dauphine" }
+        ],
+        "knowsLanguage": ["fr", "en"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.887studio.fr/#website",
+        "url": "https://www.887studio.fr/",
+        "name": "887 Studio",
+        "inLanguage": ["fr", "en"],
+        "publisher": { "@id": "https://www.887studio.fr/#org" }
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
@@ -53,19 +123,21 @@
   <div class="cursor-orb" aria-hidden="true"></div>
 
   <header class="site-header" data-reveal>
-    <a class="brand brand-lockup" href="#top" aria-label="887 Studio home">
-      <img src="assets/887-mark.png" alt="887 logo" class="brand-logo" />
+    <a class="brand brand-lockup" href="#top" aria-label="887 Studio, accueil">
+      <img src="assets/887-mark.png" alt="887 Studio" class="brand-logo" width="52" height="46" />
       <span class="brand-descriptor">VENTURE &amp; GROWTH STUDIO</span>
     </a>
 
-    <nav class="main-nav" aria-label="Navigation principale">
-      <a href="#expertise" data-i18n="nav.about">À propos</a>
-      <a href="#participations" data-i18n="nav.participations">Participations</a>
+    <nav class="main-nav" aria-label="Navigation principale" data-i18n-aria="nav.aria">
+      <a href="#activites" data-i18n="nav.activities">Activités</a>
+      <a href="#travel" data-i18n="nav.travel">Travel</a>
+      <a href="#projets" data-i18n="nav.ventures">Projets</a>
+      <a href="#fondateur" data-i18n="nav.founder">Fondateur</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
 
     <div class="header-actions">
-      <button class="lang-toggle" type="button" aria-label="Switch language">
+      <button class="lang-toggle" type="button" aria-label="Switch language / Changer de langue">
         <span data-lang-option="fr">FR</span>
         <span class="divider">/</span>
         <span data-lang-option="en">EN</span>
@@ -73,7 +145,7 @@
     </div>
   </header>
 
-  <button class="mobile-lang-toggle" type="button" aria-label="Switch language">
+  <button class="mobile-lang-toggle" type="button" aria-label="Switch language / Changer de langue">
     <span data-lang-option="fr">FR</span>
     <span class="divider">/</span>
     <span data-lang-option="en">EN</span>
@@ -82,280 +154,473 @@
   <a class="mobile-contact-cta" href="#contact" data-i18n="hero.ctaSecondary">Entrer en contact</a>
 
   <main id="top">
+    <!-- HERO -->
     <section class="hero section">
       <div class="hero-loop hero-loop-one" aria-hidden="true"></div>
       <div class="hero-loop hero-loop-two" aria-hidden="true"></div>
 
       <div class="hero-inner">
         <div class="hero-top-lockup" data-reveal>
-          <img src="assets/887-lockup.png" alt="887 Studio — Venture &amp; Growth Studio" />
+          <img src="assets/887-lockup.png" alt="887 Studio, Venture &amp; Growth Studio" width="360" height="114" />
         </div>
 
         <div class="hero-kicker" data-reveal>
           <span>887 Studio</span>
-          <span>Ventures & Growth</span>
+          <span>Ventures &amp; Growth</span>
         </div>
 
         <h1 class="hero-title" data-reveal data-reveal-delay="80">
-          <span data-i18n="hero.title">Créer le mouvement<br />et porter le changement.</span>
+          <span data-i18n="hero.title">Créer des entreprises et des expériences qui donnent envie de vivre davantage.</span>
         </h1>
 
         <p class="hero-copy" data-reveal data-reveal-delay="160" data-i18n="hero.copy">
-          887 Studio existe pour aider les entreprises et les fondateurs à passer de l’intention à l’opportunité réelle.
+          Basé sur la Côte d’Azur, 887 Studio développe de nouvelles activités dans le voyage, le sport, les loisirs et la santé, et accompagne les entreprises dans leur croissance et leur développement international.
         </p>
 
         <p class="hero-subcopy" data-reveal data-reveal-delay="240" data-i18n="hero.subcopy">
-          Nous pensons que l’innovation sert à répondre à des problèmes concrets. Nous cherchons à produire plus de mouvement et plus de lien.
+          Depuis Nice, nous explorons notamment le potentiel du tourisme expérientiel, des activités outdoor et des nouvelles formes d’hospitalité.
         </p>
 
         <div class="hero-cta" data-reveal data-reveal-delay="320">
-          <!-- Masqué temporairement (réactiver avec la section Participations) :
-          <a href="#participations" class="button button-dark" data-i18n="hero.ctaPrimary">Voir les participations</a>
-          -->
-          <a href="#contact" class="button button-dark" data-i18n="hero.ctaSecondary">Entrer en contact</a>
+          <a href="#projets" class="button button-dark" data-i18n="hero.ctaPrimary">Découvrir nos projets</a>
+          <a href="#contact" class="button button-light" data-i18n="hero.ctaSecondary">Entrer en contact</a>
         </div>
-      </div>
-    </section>
 
-    <section class="method section">
-      <div class="section-label" data-reveal data-i18n="method.label">Ce que l’on fait</div>
-      <div class="method-grid">
-        <article class="method-item" data-reveal>
-          <span class="method-number">01</span>
-          <h2 data-i18n="method.identify.title">Identifier</h2>
-          <p data-i18n="method.identify.copy">
-            Lire les signaux marché, détecter les zones de tension, repérer les comptes, usages, relais et moments où une opportunité peut naître.
-          </p>
-        </article>
-        <article class="method-item" data-reveal data-reveal-delay="90">
-          <span class="method-number">02</span>
-          <h2 data-i18n="method.structure.title">Structurer</h2>
-          <p data-i18n="method.structure.copy">
-            Transformer une intuition en offre, cible, angle commercial, récit, séquence d’activation, modèle économique ou plan de lancement.
-          </p>
-        </article>
-        <article class="method-item" data-reveal data-reveal-delay="180">
-          <span class="method-number">03</span>
-          <h2 data-i18n="method.activate.title">Activer</h2>
-          <p data-i18n="method.activate.copy">
-            Ouvrir le réseau, engager les bons acteurs, piloter la prospection, représenter l’offre, lancer un test ou construire un nouveau business.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section class="pillars section" id="ventures">
-      <div class="section-intro" data-reveal>
-        <span class="section-label" data-i18n="pillars.label">Deux piliers</span>
-        <h2 data-i18n="pillars.title">Ventures & Growth</h2>
-      </div>
-
-      <div class="pillar-card large" data-reveal>
-        <div class="pillar-index">01</div>
-        <div class="pillar-content">
-          <span class="pillar-eyebrow" data-i18n="ventures.eyebrow">Ventures</span>
-          <h3 data-i18n="ventures.title">Création et incubation de produits innovants.</h3>
-          <p data-i18n="ventures.copy1">
-            887 imagine, construit et lance des produits ou ventures à partir de problèmes concrets, de signaux marché ou de douleurs utilisateurs identifiées.
-          </p>
-          <p data-i18n="ventures.copy2">
-            Nous ne cherchons pas l’innovation pour l’innovation. Nous cherchons les sujets où une meilleure lecture du réel peut devenir un produit utile, un service vendable ou une nouvelle activité.
-          </p>
-          <p data-i18n="ventures.copy3">
-            De l’intuition au lancement, 887 intervient sur ce qui demande encore de l’humain : comprendre un problème, sentir un marché, créer le bon récit, trouver les premiers relais, convaincre les premiers utilisateurs et faire exister le projet.
-          </p>
-        </div>
-      </div>
-
-      <div class="pillar-card large" id="growth" data-reveal>
-        <div class="pillar-index">02</div>
-        <div class="pillar-content">
-          <span class="pillar-eyebrow" data-i18n="growth.eyebrow">Growth</span>
-          <h3 data-i18n="growth.title">Direction de projets de croissance et de transformation.</h3>
-          <p data-i18n="growth.copy1">
-            887 accompagne les entreprises dans les moments où il faut clarifier une ambition, ouvrir un marché, structurer une offre, accélérer un développement commercial ou porter un changement.
-          </p>
-          <p data-i18n="growth.copy2">
-            Nous intervenons sur les sujets que l’IA ne remplace pas : aligner des dirigeants, lire les rapports de force, identifier les bons acteurs, créer la confiance, ouvrir des portes, conduire des conversations sensibles et transformer une intention stratégique en mouvement réel.
-          </p>
-          <p data-i18n="growth.copy3">
-            Growth, chez 887, ce n’est pas produire plus de bruit commercial. C’est créer les conditions pour que les bonnes opportunités apparaissent, se structurent et avancent.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section class="participations section" id="participations">
-      <div class="section-intro" data-reveal>
-        <h2 data-i18n="participations.label">Nos participations</h2>
-        <p data-i18n="participations.copy">
-          887 Studio développe, incube ou accompagne des produits et projets autour de problèmes concrets. Chaque participation doit créer plus de clarté, plus de lien ou plus d’action.
+        <p class="hero-location" data-reveal data-reveal-delay="380">
+          <span>Nice</span><span aria-hidden="true">·</span><span>French Riviera</span><span aria-hidden="true">·</span><span>France</span>
         </p>
       </div>
+    </section>
 
-      <div class="participation-grid">
-        <button class="participation-card" type="button" data-project="science" data-reveal>
+    <!-- ACTIVITÉS -->
+    <section class="pillars section" id="activites">
+      <div class="section-intro" data-reveal>
+        <span class="section-label" data-i18n="pillars.label">Nos activités</span>
+        <h2 data-i18n="pillars.title">Ventures &amp; Growth</h2>
+        <p data-i18n="pillars.copy">Deux activités complémentaires : créer de nouvelles entreprises, et accompagner les entreprises existantes dans leur croissance.</p>
+      </div>
+
+      <article class="pillar-card large" id="ventures" data-reveal>
+        <div class="pillar-index" aria-hidden="true">01</div>
+        <div class="pillar-content">
+          <span class="pillar-eyebrow">Ventures</span>
+          <h3 data-i18n="ventures.title">Identifier, concevoir et lancer de nouvelles activités.</h3>
+          <p data-i18n="ventures.copy1">887 Studio identifie des opportunités de marché, conçoit de nouvelles offres et étudie leur faisabilité économique et opérationnelle.</p>
+          <p data-i18n="ventures.copy2">Le studio intervient sur l’ensemble des étapes de création d’une activité :</p>
+          <ul class="chip-list">
+            <li data-i18n="ventures.step1">Étude de marché</li>
+            <li data-i18n="ventures.step2">Conception de l’expérience client</li>
+            <li data-i18n="ventures.step3">Développement de l’offre</li>
+            <li data-i18n="ventures.step4">Modèle économique</li>
+            <li data-i18n="ventures.step5">Stratégie de distribution</li>
+            <li data-i18n="ventures.step6">Identification de partenaires</li>
+            <li data-i18n="ventures.step7">Prototypage</li>
+            <li data-i18n="ventures.step8">Lancement commercial</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="pillar-card large" id="growth" data-reveal>
+        <div class="pillar-index" aria-hidden="true">02</div>
+        <div class="pillar-content">
+          <span class="pillar-eyebrow">Growth</span>
+          <h3 data-i18n="growth.title">Accompagner la croissance des entreprises, en France et à l’international.</h3>
+          <p data-i18n="growth.copy1">887 Studio accompagne les dirigeants et les entreprises dans leurs projets de croissance en France et à l’international.</p>
+          <p data-i18n="growth.copy2">Les interventions couvrent notamment :</p>
+          <ul class="chip-list">
+            <li data-i18n="growth.item1">Entrée sur de nouveaux marchés</li>
+            <li data-i18n="growth.item2">Développement commercial</li>
+            <li data-i18n="growth.item3">Recherche de partenaires locaux</li>
+            <li data-i18n="growth.item4">Représentation commerciale</li>
+            <li data-i18n="growth.item5">Structuration d’activités</li>
+            <li data-i18n="growth.item6">Transformation des organisations</li>
+            <li data-i18n="growth.item7">Pilotage opérationnel</li>
+          </ul>
+          <div class="growth-callout">
+            <span class="growth-callout-label" data-i18n="growth.calloutLabel">Groupes internationaux</span>
+            <h4 data-i18n="growth.calloutTitle">Se développer en France</h4>
+            <p data-i18n="growth.calloutCopy">887 Studio accompagne les groupes étrangers qui souhaitent s’implanter en France : lecture du marché, identification de partenaires locaux, représentation commerciale sur place, mise en place de l’activité et pilotage opérationnel des premiers mois. Une approche nourrie par quatre années de conseil aux États-Unis et par des projets menés avec des équipes en Amérique du Nord, en Europe et en Asie.</p>
+          </div>
+        </div>
+      </article>
+
+      <div class="sectors" data-reveal>
+        <span class="section-label" data-i18n="sectors.label">Secteurs</span>
+        <ul class="sector-list">
+          <li data-i18n="sectors.s1">Voyage &amp; destination management</li>
+          <li data-i18n="sectors.s2">Tourisme expérientiel</li>
+          <li data-i18n="sectors.s3">Sports outdoor &amp; aventure</li>
+          <li data-i18n="sectors.s4">Santé, fitness &amp; bien-être</li>
+          <li data-i18n="sectors.s5">Luxe &amp; art de vivre premium</li>
+          <li data-i18n="sectors.s6">Technologie &amp; produits digitaux</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TRAVEL & DESTINATION MANAGEMENT -->
+    <section class="travel section" id="travel">
+      <div class="travel-head" data-reveal>
+        <span class="section-label" data-i18n="travel.label">Axe prioritaire</span>
+        <h2>Travel &amp; Destination Management</h2>
+        <p class="travel-subtitle" data-i18n="travel.subtitle">Explorer de nouvelles façons de vivre la Côte d’Azur.</p>
+        <span class="travel-status" data-i18n="travel.status">En phase de conception et d’étude de faisabilité</span>
+      </div>
+
+      <div class="travel-intro" data-reveal>
+        <p data-i18n="travel.intro">887 Studio étudie la création d’une Destination Management Company (DMC), une agence réceptive, sur la Côte d’Azur. Le point de départ est simple : la région accueille chaque année une clientèle internationale nombreuse, et elle réunit sur un territoire resserré la mer, la montagne, des villes connues dans le monde entier, des villages perchés et un parc national. Les travaux en cours portent sur les offres, les clientèles, la coordination locale des prestations et les modèles de distribution.</p>
+        <aside class="travel-disclaimer">
+          <p data-i18n="travel.disclaimer">887 Studio n’exploite pas d’agence de voyages et ne vend aucun séjour à ce jour. Une telle activité suppose l’immatriculation au registre des opérateurs de voyages et de séjours tenu par Atout France, une garantie financière et une assurance de responsabilité civile professionnelle. Ces démarches seraient engagées avant tout lancement commercial.</p>
+        </aside>
+      </div>
+
+      <div class="territory" data-reveal>
+        <div class="territory-head">
+          <h3 data-i18n="travel.territoryTitle">Le territoire</h3>
+          <p data-i18n="travel.territoryCopy">Moins de deux heures de route séparent le littoral des vallées du Mercantour.</p>
+        </div>
+        <ul class="territory-list">
+          <li><strong>Nice</strong><span data-i18n="travel.t1">Aéroport international, port et vieille ville : le point de départ.</span></li>
+          <li><strong>Cannes</strong><span data-i18n="travel.t2">Congrès, festivals et îles de Lérins.</span></li>
+          <li><strong>Antibes</strong><span data-i18n="travel.t3">Cap d’Antibes, port Vauban et sentier du littoral.</span></li>
+          <li><strong data-i18n="travel.t4name">Monaco et ses environs</strong><span data-i18n="travel.t4">La Principauté et les trois Corniches.</span></li>
+          <li><strong>Saint-Jean-Cap-Ferrat</strong><span data-i18n="travel.t5">Presqu’île, villas et sentiers en bord de mer.</span></li>
+          <li><strong data-i18n="travel.t6name">L’arrière-pays niçois</strong><span data-i18n="travel.t6">Villages perchés et cols cyclistes : Madone, Turini, Vence.</span></li>
+          <li><strong data-i18n="travel.t7name">Les Alpes-Maritimes</strong><span data-i18n="travel.t7">Du niveau de la mer à plus de 3 000 mètres d’altitude.</span></li>
+          <li><strong data-i18n="travel.t8name">Le Mercantour</strong><span data-i18n="travel.t8">Parc national, lacs d’altitude et faune sauvage.</span></li>
+          <li><strong data-i18n="travel.t9name">Le littoral méditerranéen</strong><span data-i18n="travel.t9">Nage en eau libre, sentiers côtiers et sports nautiques.</span></li>
+        </ul>
+      </div>
+
+      <div class="axes">
+        <h3 class="axes-title" data-reveal data-i18n="travel.axesTitle">Six axes à l’étude</h3>
+        <div class="axes-grid">
+          <article class="axis-card" data-reveal>
+            <span class="axis-number">01</span>
+            <h4 data-i18n="travel.a1title">Réceptif &amp; destination management</h4>
+            <p data-i18n="travel.a1copy">Conception de séjours et d’expériences sur mesure pour les voyageurs internationaux, les agences de voyages et les tour-opérateurs étrangers. Étude de la coordination locale des prestations : hébergement, transports, activités, guides et prestataires.</p>
+          </article>
+          <article class="axis-card" data-reveal data-reveal-delay="60">
+            <span class="axis-number">02</span>
+            <h4 data-i18n="travel.a2title">Voyage premium &amp; expérientiel</h4>
+            <p data-i18n="travel.a2copy">Création d’expériences pour découvrir autrement la Côte d’Azur : son patrimoine, ses paysages, son art de vivre, ses savoir-faire et les personnes qui les font vivre.</p>
+          </article>
+          <article class="axis-card" data-reveal data-reveal-delay="120">
+            <span class="axis-number">03</span>
+            <h4 data-i18n="travel.a3title">Voyage actif &amp; outdoor</h4>
+            <p data-i18n="travel.a3copy">Développement d’expériences autour du cyclisme, du trail, de la randonnée, de la natation en mer et des sports de montagne.</p>
+          </article>
+          <article class="axis-card" data-reveal>
+            <span class="axis-number">04</span>
+            <h4 data-i18n="travel.a4title">Bien-être &amp; longévité</h4>
+            <p data-i18n="travel.a4copy">Conception de séjours associant activité physique, récupération, nutrition, bien-être et découverte du territoire.</p>
+          </article>
+          <article class="axis-card" data-reveal data-reveal-delay="60">
+            <span class="axis-number">05</span>
+            <h4 data-i18n="travel.a5title">Voyages d’entreprise &amp; MICE</h4>
+            <p data-i18n="travel.a5copy">Étude de formats de séminaires, voyages de motivation, retraites de dirigeants et expériences collectives pour les entreprises internationales.</p>
+          </article>
+          <article class="axis-card" data-reveal data-reveal-delay="120">
+            <span class="axis-number">06</span>
+            <h4 data-i18n="travel.a6title">Distribution internationale</h4>
+            <p data-i18n="travel.a6copy">Étude des modèles de distribution B2B et B2C, et des partenariats possibles avec les hôtels indépendants, les groupes hôteliers, les conciergeries, les agences réceptives et les tour-opérateurs internationaux.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="travel-next" data-reveal>
+        <p data-i18n="travel.nextCopy">Premier projet issu de ces travaux</p>
+        <button class="button button-dark" type="button" data-project="bluehour">Blue Hour Outdoor Club</button>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section class="participations section" id="projets">
+      <span id="participations" class="anchor-alias" aria-hidden="true"></span>
+      <div class="section-intro" data-reveal>
+        <h2 data-i18n="ventures.label">Nos projets</h2>
+        <p data-i18n="ventures.copy">Des projets à différents niveaux de maturité, de l’étude de faisabilité au produit en ligne. Le statut de chacun est indiqué tel qu’il est aujourd’hui. Les concepts à l’étude ne sont ni des sociétés constituées, ni des activités commercialisées.</p>
+      </div>
+
+      <div class="project-filters" role="group" aria-label="Filtrer les projets" data-i18n-aria="filters.aria" data-reveal>
+        <button type="button" class="filter-button" data-filter="all" aria-pressed="true" data-i18n="filters.all">Tous</button>
+        <button type="button" class="filter-button" data-filter="travel" aria-pressed="false" data-i18n="filters.travel">Voyage &amp; expériences</button>
+        <button type="button" class="filter-button" data-filter="sports" aria-pressed="false" data-i18n="filters.sports">Sport &amp; bien-être</button>
+        <button type="button" class="filter-button" data-filter="digital" aria-pressed="false" data-i18n="filters.digital">Produits digitaux</button>
+      </div>
+
+      <div class="participation-grid" id="project-grid">
+        <button class="participation-card" type="button" data-project="bluehour" data-category="travel" data-reveal>
           <div class="project-card-top">
-            <div class="project-logo-slot"><img src="assets/essore-logo.png" alt="Essore" class="logo-essore" /></div>
+            <div class="project-logo-slot"><span class="logo-wordmark">Blue Hour</span></div>
             <span class="project-stamp">887</span>
           </div>
-          <span class="project-status" data-i18n="project.science.status">En ligne</span>
-          <h3 data-i18n="project.science.name">Essore</h3>
-          <p data-i18n="project.science.short">Veille scientifique utile pour les praticiens.</p>
-          <div class="project-meta">
-            <span>2026</span>
-            <span data-i18n="project.cta">Voir le projet</span>
-          </div>
+          <span class="project-status" data-i18n="status.feasibility">Étude de faisabilité</span>
+          <span class="project-eyebrow" data-i18n="cat.travel">Voyage &amp; expériences</span>
+          <h3>Blue Hour Outdoor Club</h3>
+          <p data-i18n="project.bluehour.short">Des expériences outdoor premium sur la Côte d’Azur.</p>
+          <div class="project-meta"><span>Nice · 2026</span><span data-i18n="project.cta">Voir le projet</span></div>
         </button>
 
-        <button class="participation-card" type="button" data-project="otiumly" data-reveal data-reveal-delay="90">
+        <button class="participation-card" type="button" data-project="goodyears" data-category="travel" data-reveal data-reveal-delay="60">
           <div class="project-card-top">
-            <div class="project-logo-slot"><img src="assets/otiumly-logo.svg" alt="Otiumly" class="logo-otiumly" /></div>
+            <div class="project-logo-slot"><span class="logo-wordmark">The Good Years</span></div>
             <span class="project-stamp">887</span>
           </div>
-          <span class="project-status" data-i18n="project.otiumly.status">En développement</span>
-          <h3 data-i18n="project.otiumly.name">Otiumly</h3>
-          <p data-i18n="project.otiumly.short">Le back-office des retraites et stages bien-être.</p>
-          <div class="project-meta">
-            <span>2026</span>
-            <span data-i18n="project.cta">Voir le projet</span>
-          </div>
+          <span class="project-status" data-i18n="status.concept">Concept en développement</span>
+          <span class="project-eyebrow" data-i18n="cat.travel">Voyage &amp; expériences</span>
+          <h3>The Good Years</h3>
+          <p data-i18n="project.goodyears.short">Aider les adultes à vivre les plus belles années de leur vie.</p>
+          <div class="project-meta"><span>Nice · 2026</span><span data-i18n="project.cta">Voir le projet</span></div>
         </button>
 
-        <button class="participation-card" type="button" data-project="muscule" data-reveal>
+        <button class="participation-card" type="button" data-project="otiumly" data-category="travel digital" data-reveal data-reveal-delay="120">
           <div class="project-card-top">
-            <div class="project-logo-slot"><img src="assets/muscule-logo.png" alt="Muscule" class="logo-muscule" /></div>
+            <div class="project-logo-slot"><img src="assets/otiumly-logo.svg" alt="Otiumly" class="logo-otiumly" width="42" height="42" /></div>
             <span class="project-stamp">887</span>
           </div>
-          <span class="project-status" data-i18n="project.muscule.status">Sur l’App Store</span>
-          <h3 data-i18n="project.muscule.name">Muscule</h3>
+          <span class="project-status" data-i18n="status.dev">En développement</span>
+          <span class="project-eyebrow" data-i18n="cat.travelDigital">Voyage &amp; expériences · Produits digitaux</span>
+          <h3>Otiumly</h3>
+          <p data-i18n="project.otiumly.short">Le back-office des retraites, stages sportifs et séjours bien-être.</p>
+          <div class="project-meta"><span>France · 2026</span><span data-i18n="project.cta">Voir le projet</span></div>
+        </button>
+
+        <button class="participation-card" type="button" data-project="lifeclub" data-category="sports" data-reveal>
+          <div class="project-card-top">
+            <div class="project-logo-slot"><span class="logo-wordmark">Life Club</span></div>
+            <span class="project-stamp">887</span>
+          </div>
+          <span class="project-status" data-i18n="status.concept">Concept en développement</span>
+          <span class="project-eyebrow" data-i18n="cat.sports">Sport &amp; bien-être</span>
+          <h3>Life Club</h3>
+          <p data-i18n="project.lifeclub.short">Un club de proximité pour la santé, la longévité et la vie active.</p>
+          <div class="project-meta"><span>Nice · 2026</span><span data-i18n="project.cta">Voir le projet</span></div>
+        </button>
+
+        <button class="participation-card" type="button" data-project="homgym" data-category="sports" data-reveal data-reveal-delay="60">
+          <div class="project-card-top">
+            <div class="project-logo-slot"><span class="logo-wordmark">Hom Gym</span></div>
+            <span class="project-stamp">887</span>
+          </div>
+          <span class="project-status" data-i18n="status.feasibility">Étude de faisabilité</span>
+          <span class="project-eyebrow" data-i18n="cat.sports">Sport &amp; bien-être</span>
+          <h3>Hom Gym</h3>
+          <p data-i18n="project.homgym.short">Des espaces sportifs privatifs, réservables à l’heure par les coachs.</p>
+          <div class="project-meta"><span>Nice · 2026</span><span data-i18n="project.cta">Voir le projet</span></div>
+        </button>
+
+        <button class="participation-card" type="button" data-project="muscule" data-category="sports digital" data-reveal data-reveal-delay="120">
+          <div class="project-card-top">
+            <div class="project-logo-slot"><img src="assets/muscule-logo.png" alt="Muscule" class="logo-muscule" width="67" height="34" /></div>
+            <span class="project-stamp">887</span>
+          </div>
+          <span class="project-status" data-i18n="status.appstore">Sur l’App Store</span>
+          <span class="project-eyebrow" data-i18n="cat.sportsDigital">Sport &amp; bien-être · Produits digitaux</span>
+          <h3>Muscule</h3>
           <p data-i18n="project.muscule.short">L’application iPhone de la salle de musculation.</p>
-          <div class="project-meta">
-            <span>2026</span>
-            <span data-i18n="project.cta">Voir le projet</span>
-          </div>
+          <div class="project-meta"><span>France · 2026</span><span data-i18n="project.cta">Voir le projet</span></div>
         </button>
 
-        <button class="participation-card" type="button" data-project="emmanuelle" data-reveal data-reveal-delay="90">
+        <button class="participation-card" type="button" data-project="science" data-category="digital" data-reveal>
           <div class="project-card-top">
-            <div class="project-logo-slot"><img src="assets/live-fully-logo.png" alt="LIVE FULLY." class="logo-emmanuelle" /></div>
+            <div class="project-logo-slot"><img src="assets/essore-logo.png" alt="Essore" class="logo-essore" width="82" height="30" /></div>
             <span class="project-stamp">887</span>
           </div>
-          <span class="project-status" data-i18n="project.emmanuelle.status">En ligne</span>
-          <h3 data-i18n="project.emmanuelle.name">Emmanuelle Benoist</h3>
-          <p data-i18n="project.emmanuelle.short">Praticienne en santé fonctionnelle à Nice.</p>
-          <div class="project-meta">
-            <span>2026</span>
-            <span data-i18n="project.cta">Voir le projet</span>
-          </div>
-        </button>
-        <button class="participation-card" type="button" data-project="askmarie" data-reveal>
-          <div class="project-card-top">
-            <div class="project-logo-slot"><img src="assets/ask-marie-logo.svg" alt="Ask Marie" class="logo-askmarie" /></div>
-            <span class="project-stamp">887</span>
-          </div>
-          <span class="project-status" data-i18n="project.askmarie.status">En ligne</span>
-          <h3 data-i18n="project.askmarie.name">Ask Marie</h3>
-          <p data-i18n="project.askmarie.short">Le tirage de tarot guidé par la voix de Marie.</p>
-          <div class="project-meta">
-            <span>2026</span>
-            <span data-i18n="project.cta">Voir le projet</span>
-          </div>
+          <span class="project-status" data-i18n="status.live">En ligne</span>
+          <span class="project-eyebrow" data-i18n="cat.digital">Produits digitaux</span>
+          <h3>Essore</h3>
+          <p data-i18n="project.science.short">Veille scientifique utile pour les praticiens.</p>
+          <div class="project-meta"><span>France · 2026</span><span data-i18n="project.cta">Voir le projet</span></div>
         </button>
 
-        <button class="participation-card" type="button" data-project="ymmobility" data-reveal data-reveal-delay="90">
+        <button class="participation-card" type="button" data-project="ymmobility" data-category="sports" data-reveal data-reveal-delay="60">
           <div class="project-card-top">
-            <div class="project-logo-slot"><img src="assets/ym-mobility-logo.png" alt="YM Mobility at Work" class="logo-ymmobility" /></div>
+            <div class="project-logo-slot"><img src="assets/ym-mobility-logo.png" alt="YM Mobility at Work" class="logo-ymmobility" width="42" height="40" /></div>
             <span class="project-stamp">887</span>
           </div>
-          <span class="project-status" data-i18n="project.ymmobility.status">En développement</span>
-          <h3 data-i18n="project.ymmobility.name">YM Mobility at Work</h3>
+          <span class="project-status" data-i18n="status.dev">En développement</span>
+          <span class="project-eyebrow" data-i18n="cat.sports">Sport &amp; bien-être</span>
+          <h3>YM Mobility at Work</h3>
           <p data-i18n="project.ymmobility.short">Le site du coaching sportif en entreprise.</p>
-          <div class="project-meta">
-            <span>2026</span>
-            <span data-i18n="project.cta">Voir le projet</span>
-          </div>
+          <div class="project-meta"><span>Paris · 2026</span><span data-i18n="project.cta">Voir le projet</span></div>
         </button>
 
-        <button class="participation-card" type="button" data-project="culturesante" data-reveal>
+        <button class="participation-card" type="button" data-project="emmanuelle" data-category="sports" data-reveal data-reveal-delay="120">
+          <div class="project-card-top">
+            <div class="project-logo-slot"><img src="assets/live-fully-logo.png" alt="LIVE FULLY." class="logo-emmanuelle" width="42" height="42" /></div>
+            <span class="project-stamp">887</span>
+          </div>
+          <span class="project-status" data-i18n="status.live">En ligne</span>
+          <span class="project-eyebrow" data-i18n="cat.sports">Sport &amp; bien-être</span>
+          <h3>Emmanuelle Benoist</h3>
+          <p data-i18n="project.emmanuelle.short">Praticienne en santé fonctionnelle à Nice.</p>
+          <div class="project-meta"><span>Nice · 2026</span><span data-i18n="project.cta">Voir le projet</span></div>
+        </button>
+
+        <button class="participation-card" type="button" data-project="culturesante" data-category="sports" data-reveal>
           <div class="project-card-top">
             <div class="project-logo-slot"><span class="logo-culturesante">Culture Santé</span></div>
             <span class="project-stamp">887</span>
           </div>
-          <span class="project-status" data-i18n="project.culturesante.status">En écriture</span>
-          <h3 data-i18n="project.culturesante.name">Culture Santé</h3>
+          <span class="project-status" data-i18n="status.writing">En écriture</span>
+          <span class="project-eyebrow" data-i18n="cat.sports">Sport &amp; bien-être</span>
+          <h3>Culture Santé</h3>
           <p data-i18n="project.culturesante.short">Un livre pour comprendre sa santé et agir au quotidien.</p>
-          <div class="project-meta">
-            <span>2026</span>
-            <span data-i18n="project.cta">Voir le projet</span>
+          <div class="project-meta"><span>France · 2026</span><span data-i18n="project.cta">Voir le projet</span></div>
+        </button>
+
+        <button class="participation-card" type="button" data-project="askmarie" data-category="digital" data-reveal data-reveal-delay="60">
+          <div class="project-card-top">
+            <div class="project-logo-slot"><img src="assets/ask-marie-logo.svg" alt="Ask Marie" class="logo-askmarie" width="42" height="42" /></div>
+            <span class="project-stamp">887</span>
           </div>
+          <span class="project-status" data-i18n="status.live">En ligne</span>
+          <span class="project-eyebrow" data-i18n="cat.digital">Produits digitaux</span>
+          <h3>Ask Marie</h3>
+          <p data-i18n="project.askmarie.short">Le tirage de tarot guidé par la voix de Marie.</p>
+          <div class="project-meta"><span data-i18n="loc.online">En ligne · 2026</span><span data-i18n="project.cta">Voir le projet</span></div>
         </button>
       </div>
     </section>
 
+    <!-- FONDATEUR -->
+    <section class="founder section" id="fondateur">
+      <div class="founder-grid">
+        <div class="founder-id" data-reveal>
+          <span class="section-label" data-i18n="founder.label">Fondateur</span>
+          <h2>Vincent Benoist</h2>
+          <p class="founder-role" data-i18n="founder.role">Fondateur de 887 Studio, Nice</p>
+          <dl class="founder-facts">
+            <div>
+              <dt data-i18n="founder.educationLabel">Formation</dt>
+              <dd>ESCP Business School<br />Université Paris-Dauphine</dd>
+            </div>
+            <div>
+              <dt data-i18n="founder.languagesLabel">Langues</dt>
+              <dd data-i18n="founder.languages">Français, langue maternelle<br />Anglais courant</dd>
+            </div>
+            <div>
+              <dt data-i18n="founder.basedLabel">Expérience</dt>
+              <dd data-i18n="founder.based">Paris, San Francisco, New York, Nice</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="founder-body" data-reveal data-reveal-delay="100">
+          <p class="founder-lead" data-i18n="founder.bio1">Dirigeant et entrepreneur français installé à Nice, Vincent Benoist a plus de quinze ans d’expérience en stratégie, direction générale, innovation et développement international, en France et pendant quatre ans aux États-Unis, à San Francisco et New York.</p>
+          <p data-i18n="founder.bio2">Chez PwC Strategy&amp;, puis au Boston Consulting Group, il a accompagné des groupes internationaux et des investisseurs dans leurs décisions stratégiques, leurs acquisitions et leurs transformations opérationnelles. Chez Sephora, groupe LVMH, il a travaillé sur les projets internationaux d’innovation, les nouvelles activités, les partenariats stratégiques et les expériences clients digitales et en magasin, avec les équipes américaines, européennes et asiatiques. Il a ensuite dirigé Office-In, une entreprise de plus de 10 millions d’euros de chiffre d’affaires, avec la responsabilité complète du compte de résultat et une croissance annuelle de 20 %.</p>
+          <p data-i18n="founder.bio3">Passionné de voyages, de cyclisme, de course à pied, de trail, de montagne et de santé, il s’est installé sur la Côte d’Azur pour y développer des projets autour de ces sujets, en s’appuyant sur l’attractivité internationale du territoire. Il fonde 887 Studio en 2026.</p>
+
+          <h3 class="founder-timeline-title" data-i18n="founder.careerTitle">Parcours</h3>
+          <ol class="founder-timeline">
+            <li><span class="tl-year">2026</span><span class="tl-role">Founder</span><span class="tl-org">887 Studio · Nice</span></li>
+            <li><span class="tl-year">2024-2026</span><span class="tl-role">General Manager</span><span class="tl-org">Office-In</span></li>
+            <li><span class="tl-year">2021-2024</span><span class="tl-role">Global Innovation &amp; New Ventures Director</span><span class="tl-org">Sephora · LVMH</span></li>
+            <li><span class="tl-year">2018-2021</span><span class="tl-role">Project Leader</span><span class="tl-org">Boston Consulting Group</span></li>
+            <li><span class="tl-year">2010-2018</span><span class="tl-role">Manager</span><span class="tl-org">PwC Strategy&amp; · Paris, San Francisco, New York</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERTISE -->
     <section class="expertise section" id="expertise">
       <div class="section-intro" data-reveal>
         <span class="section-label" data-i18n="expertise.label">Expertise</span>
-        <h2 data-i18n="expertise.title">L’expérience stratégique rencontre le terrain.</h2>
+        <h2 data-i18n="expertise.title">Six domaines, entre expérience acquise et terrains explorés.</h2>
+        <p data-i18n="expertise.copy">Chaque domaine indique d’où vient la compétence : une expérience professionnelle, les projets du studio, ou les deux.</p>
       </div>
 
       <div class="expertise-list">
         <article data-reveal>
-          <h3 data-i18n="expertise.luxury.title">Luxe & retail</h3>
-          <p data-i18n="expertise.luxury.copy">Expérience client, innovation, distribution, CRM, omnicanal, nouveaux services, excellence opérationnelle et transformation des modèles commerciaux.</p>
+          <div class="expertise-head">
+            <span class="expertise-number">01</span>
+            <h3>International Business Development</h3>
+            <span class="expertise-tag" data-i18n="tag.experience">Expérience professionnelle</span>
+          </div>
+          <p data-i18n="expertise.e1">Quatre années aux États-Unis pour PwC Strategy&amp;, à San Francisco et New York, puis des projets menés chez Sephora avec les équipes américaines, européennes et asiatiques. Chez BCG et Strategy&amp;, accompagnement de groupes internationaux et d’investisseurs dans leurs décisions stratégiques et leurs acquisitions. Aujourd’hui, 887 Studio met cette expérience au service des entreprises étrangères qui veulent se développer en France.</p>
         </article>
         <article data-reveal>
-          <h3 data-i18n="expertise.ai.title">Innovation & IA appliquée</h3>
-          <p data-i18n="expertise.ai.copy">Identification d’usages concrets, cadrage produit, automatisation intelligente, agents métiers, outils internes, prototypes et nouveaux services augmentés par l’IA.</p>
+          <div class="expertise-head">
+            <span class="expertise-number">02</span>
+            <h3>Travel &amp; Destination Management</h3>
+            <span class="expertise-tag tag-explored" data-i18n="tag.explored">Exploré par le studio depuis 2026</span>
+          </div>
+          <p data-i18n="expertise.e2">Un domaine que 887 Studio étudie depuis 2026, sans antécédent professionnel dans le secteur. Les travaux portent sur un projet de DMC sur la Côte d’Azur : clientèles internationales, formats de séjours, coordination des prestataires locaux et distribution auprès des hôtels, conciergeries et tour-opérateurs. Blue Hour Outdoor Club en est la première application.</p>
         </article>
         <article data-reveal>
-          <h3 data-i18n="expertise.transformation.title">Transformation & croissance</h3>
-          <p data-i18n="expertise.transformation.copy">Structuration de priorités, gouvernance, pilotage de projets, accélération commerciale, clarification de l’offre et nouveaux relais de croissance.</p>
+          <div class="expertise-head">
+            <span class="expertise-number">03</span>
+            <h3>Luxury &amp; Customer Experience</h3>
+            <span class="expertise-tag" data-i18n="tag.experience">Expérience professionnelle</span>
+          </div>
+          <p data-i18n="expertise.e3">Trois années chez Sephora, groupe LVMH, sur l’innovation internationale, les nouvelles activités, les partenariats stratégiques et les expériences clients, en ligne comme en magasin. Des parcours conçus pour plusieurs marchés à la fois, avec les exigences de service d’une clientèle internationale.</p>
         </article>
         <article data-reveal>
-          <h3 data-i18n="expertise.management.title">Direction générale</h3>
-          <p data-i18n="expertise.management.copy">Accompagnement de dirigeants sur les moments de transition, de structuration, de repositionnement ou de passage à l’échelle.</p>
+          <div class="expertise-head">
+            <span class="expertise-number">04</span>
+            <h3>Venture Building &amp; Innovation</h3>
+            <span class="expertise-tag tag-both" data-i18n="tag.both">Expérience et projets du studio</span>
+          </div>
+          <p data-i18n="expertise.e4">Direction de l’innovation et des nouvelles activités chez Sephora, puis création de produits au sein de 887 Studio : une application iPhone publiée sur l’App Store, un service de veille scientifique en ligne et plusieurs concepts à l’étude. Chaque projet passe par l’étude de marché, le prototype, le test auprès d’utilisateurs réels, puis la décision de poursuivre ou d’arrêter.</p>
+        </article>
+        <article data-reveal>
+          <div class="expertise-head">
+            <span class="expertise-number">05</span>
+            <h3>General Management &amp; Operations</h3>
+            <span class="expertise-tag" data-i18n="tag.experience">Expérience professionnelle</span>
+          </div>
+          <p data-i18n="expertise.e5">Direction générale d’Office-In de 2024 à 2026 : plus de 10 millions d’euros de chiffre d’affaires, responsabilité complète du compte de résultat et croissance annuelle de 20 %. Auparavant, chez BCG et Strategy&amp;, conduite de transformations opérationnelles pour des groupes internationaux.</p>
+        </article>
+        <article data-reveal>
+          <div class="expertise-head">
+            <span class="expertise-number">06</span>
+            <h3>Health, Sports &amp; Wellness</h3>
+            <span class="expertise-tag tag-explored" data-i18n="tag.studio">Projets du studio</span>
+          </div>
+          <p data-i18n="expertise.e6">Muscule, application de musculation sur iPhone, et Essore, veille scientifique pour les praticiens de santé, sont en ligne. Life Club, Hom Gym et le volet bien-être de Blue Hour sont à l’étude. Un domaine que Vincent pratique aussi au quotidien : cyclisme, course à pied, trail et montagne.</p>
         </article>
       </div>
     </section>
 
+    <!-- MANIÈRE DE TRAVAILLER -->
     <section class="working section">
       <div class="working-card" data-reveal>
         <div class="working-logo-lockup" aria-hidden="true">
-          <img src="assets/887-mark.png" alt="887 logo" class="working-logo" />
+          <img src="assets/887-mark.png" alt="" class="working-logo" width="190" height="168" loading="lazy" />
           <span>VENTURE &amp; GROWTH STUDIO</span>
         </div>
         <div>
           <span class="section-label" data-i18n="working.label">Notre manière de travailler</span>
-          <h2 data-i18n="working.title">Producteur de mouvement.</h2>
-          <p data-i18n="working.copy">
-            887 fonctionne comme un studio : léger, exigeant, hybride, orienté construction. Chaque mission doit répondre à une question simple : qu’est-ce qui doit bouger, maintenant, pour créer une opportunité réelle ?
-          </p>
+          <h2 data-i18n="working.title">Étudier avant de lancer.</h2>
+          <p data-i18n="working.copy">Chaque projet suit le même chemin : étude du marché, conception de l’offre, modèle économique, test auprès de premiers utilisateurs, puis décision de lancer, de modifier ou d’arrêter. Les projets présentés ici en sont à des étapes différentes, et leur statut est indiqué tel quel.</p>
         </div>
       </div>
     </section>
 
+    <!-- CONTACT -->
     <section class="contact section" id="contact">
       <div class="contact-copy" data-reveal>
         <span class="section-label" data-i18n="contact.label">Contact</span>
-        <h2 data-i18n="contact.title">Une ambition à structurer, une opportunité à explorer, un projet à faire sortir du flou ?</h2>
-        <p data-i18n="contact.copy">Écrivez-nous.</p>
+        <h2 data-i18n="contact.title">Un projet d’implantation en France, une expérience à créer sur la Côte d’Azur, un partenariat à étudier ?</h2>
+        <p data-i18n="contact.copy">Dirigeants, groupes touristiques, hôteliers, investisseurs, entrepreneurs : écrivez-nous.</p>
+        <p class="contact-place">887 Studio · Nice, France</p>
       </div>
 
       <form class="contact-form" data-reveal data-reveal-delay="120" action="https://formsubmit.co/62ffd0026dcda1b7c41ddc8307894565" method="POST">
         <div class="form-row">
           <label>
             <span data-i18n="form.name">Nom</span>
-            <input type="text" name="name" required />
+            <input type="text" name="name" autocomplete="name" required />
           </label>
           <label>
             <span>Email</span>
-            <input type="email" name="email" required />
+            <input type="email" name="email" autocomplete="email" required />
           </label>
         </div>
         <label>
           <span data-i18n="form.company">Entreprise</span>
-          <input type="text" name="company" />
+          <input type="text" name="company" autocomplete="organization" />
         </label>
         <label>
           <span data-i18n="form.subject">Sujet</span>
@@ -377,30 +642,25 @@
 
   <footer class="site-footer">
     <span>887 Studio</span>
-    <span>Ventures & Growth</span>
+    <span>Ventures &amp; Growth · Nice, France</span>
     <a href="mentions-legales.html" data-i18n="footer.legal">Mentions légales</a>
-    <span>© <span id="year"></span></span>
+    <span>© <span id="year">2026</span></span>
   </footer>
 
   <div class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="modal-backdrop" data-close-modal></div>
     <article class="modal-card">
-      <button class="modal-close" type="button" aria-label="Close" data-close-modal>×</button>
+      <button class="modal-close" type="button" aria-label="Fermer" data-i18n-aria="modal.close" data-close-modal>×</button>
       <div class="modal-topline">
-        <span id="modal-status"></span>
+        <span id="modal-status" class="modal-status"></span>
+        <span id="modal-location"></span>
         <span id="modal-year"></span>
       </div>
       <h2 id="modal-title"></h2>
-      <p id="modal-category" class="modal-category"></p>
-      <div class="modal-section">
-        <h3 data-i18n="modal.problem">Problème</h3>
-        <p id="modal-problem"></p>
-      </div>
-      <div class="modal-section">
-        <h3 data-i18n="modal.answer">Réponse</h3>
-        <p id="modal-answer"></p>
-      </div>
-      <a id="modal-link" class="button button-light modal-link" href="#" target="_blank" rel="noreferrer" data-i18n="modal.link">Lien à venir</a>
+      <p id="modal-baseline" class="modal-category"></p>
+      <p id="modal-category" class="modal-cat-line"></p>
+      <div id="modal-body"></div>
+      <a id="modal-link" class="button button-light modal-link" href="#" target="_blank" rel="noreferrer">Lien à venir</a>
     </article>
   </div>
 
